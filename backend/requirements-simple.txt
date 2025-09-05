@@ -1,0 +1,26 @@
+# Core FastAPI dependencies
+fastapi>=0.100.0
+uvicorn[standard]>=0.20.0
+python-multipart>=0.0.6
+
+# Database
+sqlalchemy>=2.0.0
+
+# OCR and Image Processing (simplified versions)
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# LangChain and AI Integration
+langchain>=0.1.0
+langchain-community>=0.0.10
+ollama>=0.1.7
+requests>=2.31.0
+
+# Utilities
+aiofiles>=23.0.0
+httpx>=0.25.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Development
+pytest>=7.0.0
